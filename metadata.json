@@ -1,0 +1,5 @@
+{
+  "name": "Karnataka Kitchen - Authentic South Indian Flavours",
+  "description": "Premium Karnataka-style South Indian restaurant in Bistupur, Jamshedpur. Serving crispy dosas, fluffy idlis, and authentic filter coffee.",
+  "requestFramePermissions": ["geolocation"]
+}
